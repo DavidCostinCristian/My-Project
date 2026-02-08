@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<head><title>Page 2</title><head>
+<body style="background-color: khaki;">
+    <h1>Ștergeri și inserări de elemente</h1>
+    <h3>Ștergerea</h3>
+    <p>
+        Să considerăm următoarea problemă: Se dă un șir X cu n elemente întregi și un număr p. Să se șteargă din șirul X elementul aflat pe poziția p. Să considerăm următorul vector cu n=10 elemente și p=4.
+    </p>
+    <p>
+        Dorim să eliminăm din vector elementul de indice 4, cel cu valoarea X[4] = 34. În urma eliminării vectorul trebuie să arate astfel:
+        <p>
+            <img src="tablouri-unidimensionale-1-stergere.png" style="border-style: solid; border-width: 5px; border-color: goldenrod;">
+        </p>
+    </p>
+    <p>Cum procedăm?</p>
+    <ul>
+        <li>elementele cu indici p+1, p+2, …, n-1 se mută spre stânga cu o poziție</li>
+        <li>dimensiunea n a tabloului se micșorează cu 1</li>
+    </ul>
+    <p>Ștergerea se face astfel (elemntele tabloului sunt indexate de la 0): for(int i = p ; i < n - 1; i ++) X[i] = X[i+1]; n --;</p>
+    <h3>Adăugarea unui element într-un vector</h3>
+    <p>Adăugarea unui element într-un vector înseamnă mărirea dimensiunii logice n a vectorului și memorarea în ultimul element a noii valori. Următoarele secvențe adaugă o valoare într-un vector indexat de la 0.</p>
+    <h3>Inserarea unui element într-un vector</h3>
+    <p>Se dă un șir X cu n elemente întregi, o valoare întreagă val și un număr p. Să se insereze pe poziția p în șir valoarea val.</p>
+    <p>Similar cu algoritmul de ștergere a unui element dintr-un vector, și cel de inserare presupune modificarea elementelor din dreapta lui X[p]. De data aceasta elementele vor fi mutate spre dreapta, începând cu ultimul. Elementul X[p] se înlocuiește cu noua valoare, iar dimensiunea logică a vectorului crește, fără a depăși însă dimensiunea fizică.</p>
+    <a href="Project.html">Return</a>
+</body>

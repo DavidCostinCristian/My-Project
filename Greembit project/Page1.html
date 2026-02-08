@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<head><title>Page 1</title></head>
+<body style="background-color: khaki;">
+    <h1>Declararea și parcurgerea tablourilor unidimensionale</h1>
+    <h3>Un tablou unidimensional se declară în C++ astfel: tipDeBază denumire[Dimensiune];</h3>
+    <h3>Care sunt valorile inițiale ale elementelor tabloului? Regula este aceeași ca pentru alte variabile:</h3>
+    <ul>
+        <li>elementele unui tablou declarat global (în afara oricărei funcții) sunt inițializate cu 0;</li>
+        <li>elementele unui tablou declarat local (în interiorul unei funcții) sunt inițializate cu valori aleatorii. Faptul că anumite implementări la compilatorului C++ inițializează și variabilele local cu 0 nu este o regulă, ea nu este garantată de standardul C++.</li>
+    </ul>
+    <h3>Referirea unui element</h3>
+    <p>
+        Referirea unui element se face prin operatorul de indexare, [], care are prioritate maximă. De exemplu: X[0], X[5], X[i].
+    </p>
+    <p>
+        Aici X este identificatorul tabloului (denumirea), iar 0, 5 sau i sunt indicii. Este necesar ca programatorul (adică TU!) să se asigure că valoarea indicelui se găsește în intervalul potrivit pentru tabloul dat (în exemplul nostru între 0 și 9).
+    </p>
+    <p>
+         Un element al tabloului, referit prin indice este tratat ca o variabilă oarecare de tipul stabilit la declarare.
+    </p>
+    <h3>Dimensiunea unui tablou unidimensional</h3>
+    <p>
+        La declararea unui tablou unidimensional se precizează o dimensiune pentru acesta. Aceasta reprezintă o dimensiune fizică a tabloului – numărul maxim de elemente pe care le-ar putea avea acesta, conform restricțiilor problemei.
+    </p>
+    <p>
+        De cele mai multe ori, în program nu se folosesc toate elementele tabloului. De regulă, enunțul unei probleme cu tablouri este:
+    </p>
+    <p>
+        “Se citește un vector cu n elemente, numere …. Să se …..”
+    </p>
+    <p>
+        Este deci necesar ca în program să avem o variabilă – de regulă se notează n, care să reprezinte dimensiunea logică a tabloului – numărul de elemente ale tabloului care la un moment dat sunt utilizate în program.
+    </p>
+    <h3>Parcurgerea unui tablou unidimensional</h3>
+    <p>
+        Parcurgerea unui tablou reprezintă referirea fiecărui element al tabloului, într-o anumită ordine. Referirea elementului se face prin intermediul indicelui, cu ajutorul operatorului de indexare.
+    </p>
+    <a href="Project.html">Return</a>
+</body>

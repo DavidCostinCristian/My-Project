@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<head><title>Page 3</title></head>
+<body style="background-color: khaki;">
+    <h1>Verificarea unor proprietăți</h1>
+    <p>Se pot formula foarte multe probleme în care se cere să se verifice dacă elementele unui vector respectă diverse proprietăți, dar toate se pot reduce în cele din urmă la una dintre următoarele:</p>
+    <ul>
+        <li>să se verifice dacă toate elementele unui vector dat respectă o anumită regulă;</li>
+        <li>să se verifice dacă într-un vector dat există elemente care respectă o anumită regulă.</li>
+    </ul>
+    <p>O rezolvare ar putea fi să numărăm elementele care respectă regula. La final:</p>
+    <ul>
+        <li>dacă numărul de elemente care respectă regula este egal cu numărul total de elemente din vector, atunci toate elementele respectă regula</li>
+        <li>dacă numărul de elemente care respectă regula este nenul, atunci există elemente care respectă regula.</li>
+    </ul>
+    <p>Altă rezolvare, mai bună, ne permite să oprim parcurgerea când suntem siguri că vectorul respectă sau nu proprietatea dorită. Vom folosi o variabilă booleană (cu valori true sau false, 1 sau 0, …):</p>
+    <ul>
+        <li>dacă la final variabila are valoarea true, atunci vectorul respectă regula,</li>
+        <li>dacă la final variabila are valoare false, atunci vectorul nu respectă regula.</li>
+    </ul>
+    <h3>Toate elementele respectă regula</h3>
+    <ul>
+        <li>inițializăm variabila cu true</li>
+        <li>parcurgem vectorul</li>
+        <ul>
+            <li style="empty-cells">dacă elementul curent nu respectă regula dorită</li>
+            <ul>
+                <li style="box">variabila devine false</li>
+                <li>parcurgerea vectorului poate opri</li>
+            </ul>
+        </ul>
+    </ul>
+    <br>
+    <h3>Există elemente care respectă regula</h3>
+    <ul>
+        <li>inițializăm variabila cu false</li>
+        <li>parcurgem vectorul</li>
+        <ul>
+            <li style="empty-cells">dacă elementul curent respectă regula dorită</li>
+            <ul>
+                <li style="box">variabila devine true</li>
+                <li>parcurgerea vectorului poate opri</li>
+            </ul>
+        </ul>
+    </ul>
+    <a href="Project.html">Return</a>
+</body>
